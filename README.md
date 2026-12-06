@@ -1,3 +1,5 @@
+# 💫 About Me :
+** Pursuing B.E in Artificial Intelligence & Data Science || A passionate ML Engineer || Data Analyst **
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/the.kadam) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/thekadam05) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:omgkadam2@gmail.com) 
